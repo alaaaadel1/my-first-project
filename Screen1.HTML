@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>GLOW BEAUTY</title>
+  <!-- ربط ملف الـ CSS الخارجي -->
+  <link rel="stylesheet" href="file.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <header>
+    <div class="logo">GLOW BEAUTY</div>
+    <nav>
+      <ul>
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">CART</a></li>
+        <li><a href="#">LIKES</a></li>
+        <li><a href="#">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <button class="cta-btn">Shop Now</button>
+  </section>
+
+  <!-- Headline Section -->
+  <section class="headline-section">
+    <h1>GLOW BEAUTY ESSENTIALS</h1>
+    <h3></h3>
+    <p></p>
+  </section>
+
+  <!-- Parallax Image Section -->
+  <section class="parallax-section"></section>
+
+  <!-- Thumbnail Images (Rhode Product Gallery + Hover Effect) -->
+  <section class="thumbnails-section">
+    <div class="grid-container">
+      
+      <!-- Card 1 -->
+      <div class="thumb-card">
+        <img src="image/photo_2026-08-03_21-21-16.jpg" alt="Rhode Product 1">
+        <div class="hover-overlay"> Lipstik </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="thumb-card">
+        <img src="image/photo_2026-08-03_21-21-23.jpg" alt="Rhode Product 2">
+        <div class="hover-overlay"> Skin Care</div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="thumb-card">
+        <img src="image/photo_2026-08-03_21-21-41.jpg" alt="Rhode Product 3">
+        <div class="hover-overlay">Blush</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Banner / Carousel Section -->
+  <section class="carousel-section">
+    <button class="carousel-arrow">&#10095;</button>
+    <div>
+      <h2>Immerse Yourself In Rhode Products & Unveil Your Beauty</h2>
+      <p>Achieve a Glass-Skin Glow With Effortless Touches</p>
+    </div>
+    <button class="carousel-arrow">&#10094;</button>
+  </section>
+
+  <!-- Lead Magnet & Email Subscribe Box -->
+  <section class="lead-magnet">
+    <h2>Claim Your 15% Discount</h2>
+    <p>Indulge In Exclusive Savings Today</p>
+    
+    <form class="subscribe-form" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="First Name" required>
+      <input type="email" placeholder="Email" required>
+      <button type="submit">اشتراك</button>
+    </form>
+  </section>
+  <script>
+  // الكود ده بيخلي لما تدوس على أي كارت يفتح الصفحة المحددة له
+  const cards = document.querySelectorAll('.thumb-card');
+  const pages = ['Screen2.HTML', 'Screen3.HTML', 'Screen4.HTML'];
+
+  cards.forEach((card, index) => {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', () => {
+      window.open(pages[index], '_blank');5
+    });
+  });
+</script
+
+  <!-- Footer Area -->
+  <footer>
+    <ul class="footer-menu">
+      <li><a href="#">الرئيسية</a></li>
+      <li><a href="#">عنا</a></li>
+      <li><a href="#">الخدمات</a></li>
+      <li><a href="#">المجلة</a></li>
+      <li><a href="#">تواصل معنا</a></li>
+    </ul>
+    <p class="copyright">copyright | GLOW BEAUTY</p>
+  </footer>
+
+</body>
+</html>

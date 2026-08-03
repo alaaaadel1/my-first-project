@@ -1,0 +1,280 @@
+/* ==========================================
+   1. Colors & Global Styles (Rhode Aesthetic)
+   ========================================== */
+:root {
+  --bg-main: #FAF8F5;        /* خلفية ناعمة وفاخرة */
+  --card-bg: #F3ECE7;        /* بيج دافئ للمربعات */
+  --accent-rose: #E8C5C8;    /* وردي هادئ */
+  --text-dark: #332E2C;      /* بني رمادي غامق للنصوص */
+  --text-muted: #7A726D;     /* نصوص ثانوية */
+  --btn-bg: #4A403A;         /* لون الأزرار */
+  --btn-hover: #2D2622;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ==========================================
+   2. Navigation Menu
+   ========================================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: rgba(250, 248, 245, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #EBE5DF;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--accent-rose);
+}
+
+/* ==========================================
+   3. Hero Section
+   ========================================== */
+.hero-section {
+  height: 65vh;
+  background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)), 
+              url("image/photo_2026-08-03_21-20-53.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta-btn {
+  background-color: var(--btn-bg);
+  color: #fff;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: var(--btn-hover);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   4. Headline Section
+   ========================================== */
+.headline-section {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.headline-section h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.headline-section h3 {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-bottom: 15px;
+  font-weight: 400;
+}
+
+.headline-section p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   5. Parallax Image
+   ========================================== */
+
+/* ==========================================
+   6. Thumbnail Images & Hover Effect (Rhode Grid)
+   ========================================== */
+.thumbnails-section {
+  padding: 80px 8%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.thumb-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--card-bg);
+}
+
+.thumb-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* تأثير الـ Hover */
+.thumb-card:hover img {
+  transform: scale(1.08);
+}
+
+.thumb-card .hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(74, 64, 58, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.thumb-card:hover .hover-overlay {
+  opacity: 1;
+}
+
+/* ==========================================
+   7. Carousel / Banner Section
+   ========================================== */
+.carousel-section {
+  background-color: #EDE7E1;
+  padding: 60px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.carousel-arrow {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  padding: 10px;
+}
+
+/* ==========================================
+   8. Lead Magnet & Subscription
+   ========================================== */
+.lead-magnet {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.lead-magnet h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.lead-magnet p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  max-width: 700px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.subscribe-form input {
+  padding: 14px 20px;
+  border: 1px solid #D5CDA9;
+  border-radius: 4px;
+  flex: 1;
+  min-width: 200px;
+  outline: none;
+}
+
+.subscribe-form button {
+  background-color: var(--text-dark);
+  color: #fff;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.subscribe-form button:hover {
+  background-color: var(--accent-rose);
+  color: var(--text-dark);
+}
+
+/* ==========================================
+   9. Footer Area
+   ========================================== */
+footer {
+  background-color: #E6E0DA;
+  padding: 40px 8% 20px;
+  text-align: center;
+  border-top: 1px solid #DCD5CE;
+}
+
+.footer-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.footer-menu a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.copyright {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
